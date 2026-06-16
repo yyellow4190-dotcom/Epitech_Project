@@ -1,0 +1,128 @@
+[
+  {
+    "title": "La La Land",
+    "genre": "Romance",
+    "runtime": 128,
+    "description": "꿈과 사랑 사이에서 고민하는 두 사람의 음악 영화",
+    "mood_tags": ["설렘", "감동"]
+  },
+  {
+    "title": "About Time",
+    "genre": "Romance",
+    "runtime": 123,
+    "description": "시간여행을 통해 사랑과 가족의 의미를 깨닫는 영화",
+    "mood_tags": ["힐링", "설렘", "감동"]
+  },
+  {
+    "title": "Me Before You",
+    "genre": "Romance",
+    "runtime": 110,
+    "description": "서로 다른 삶을 살아온 두 사람이 만나 변화하는 이야기",
+    "mood_tags": ["감동", "설렘"]
+  },
+  {
+    "title": "John Wick",
+    "genre": "Action",
+    "runtime": 101,
+    "description": "강렬한 액션과 빠른 전개가 돋보이는 복수극",
+    "mood_tags": ["통쾌함"]
+  },
+  {
+    "title": "Mad Max: Fury Road",
+    "genre": "Action",
+    "runtime": 120,
+    "description": "거친 사막 세계를 배경으로 펼쳐지는 압도적인 액션 영화",
+    "mood_tags": ["통쾌함"]
+  },
+  {
+    "title": "Top Gun: Maverick",
+    "genre": "Action",
+    "runtime": 130,
+    "description": "전투기 조종사들의 도전과 성장을 그린 액션 드라마",
+    "mood_tags": ["통쾌함", "감동"]
+  },
+  {
+    "title": "The Intern",
+    "genre": "Comedy",
+    "runtime": 121,
+    "description": "세대 차이를 넘어 서로에게 배우는 따뜻한 직장 코미디",
+    "mood_tags": ["힐링", "가볍게 보기"]
+  },
+  {
+    "title": "Legally Blonde",
+    "genre": "Comedy",
+    "runtime": 96,
+    "description": "편견을 깨고 자신의 가능성을 증명하는 유쾌한 영화",
+    "mood_tags": ["가볍게 보기", "통쾌함"]
+  },
+  {
+    "title": "The Devil Wears Prada",
+    "genre": "Comedy",
+    "runtime": 109,
+    "description": "패션 업계를 배경으로 성장과 선택을 보여주는 영화",
+    "mood_tags": ["가볍게 보기", "통쾌함"]
+  },
+  {
+    "title": "Little Women",
+    "genre": "Drama",
+    "runtime": 135,
+    "description": "네 자매의 꿈과 사랑, 성장을 그린 따뜻한 드라마",
+    "mood_tags": ["힐링", "감동"]
+  },
+  {
+    "title": "The Pursuit of Happyness",
+    "genre": "Drama",
+    "runtime": 117,
+    "description": "어려움 속에서도 희망을 잃지 않는 부자의 이야기",
+    "mood_tags": ["감동"]
+  },
+  {
+    "title": "Forrest Gump",
+    "genre": "Drama",
+    "runtime": 142,
+    "description": "한 남자의 특별한 인생 여정을 통해 시대와 사랑을 보여주는 영화",
+    "mood_tags": ["감동", "힐링"]
+  },
+  {
+    "title": "Interstellar",
+    "genre": "Sci-Fi",
+    "runtime": 169,
+    "description": "우주 탐사를 통해 가족과 인류의 미래를 그린 영화",
+    "mood_tags": ["감동"]
+  },
+  {
+    "title": "The Martian",
+    "genre": "Sci-Fi",
+    "runtime": 144,
+    "description": "화성에 홀로 남겨진 과학자의 생존기를 그린 영화",
+    "mood_tags": ["통쾌함", "가볍게 보기"]
+  },
+  {
+    "title": "Arrival",
+    "genre": "Sci-Fi",
+    "runtime": 116,
+    "description": "외계 생명체와의 소통을 통해 시간과 선택을 다루는 영화",
+    "mood_tags": ["감동"]
+  },
+  {
+    "title": "Inside Out",
+    "genre": "Animation",
+    "runtime": 95,
+    "description": "감정 캐릭터들을 통해 성장과 마음을 다룬 애니메이션",
+    "mood_tags": ["힐링", "감동"]
+  },
+  {
+    "title": "Coco",
+    "genre": "Animation",
+    "runtime": 105,
+    "description": "음악과 가족의 기억을 아름답게 풀어낸 애니메이션",
+    "mood_tags": ["감동", "힐링"]
+  },
+  {
+    "title": "Zootopia",
+    "genre": "Animation",
+    "runtime": 108,
+    "description": "동물 도시에서 펼쳐지는 유쾌한 모험과 성장 이야기",
+    "mood_tags": ["가볍게 보기", "통쾌함"]
+  }
+]
